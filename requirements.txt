@@ -1,0 +1,10 @@
+jupyterlab
+ipython
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn
+kagglehub
+keras>=3
+tensorflow>=2.16
